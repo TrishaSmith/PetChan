@@ -1,0 +1,104 @@
+body {
+    margin: 0; 
+    min-height: 90vh;
+
+    /* Add a background color */
+    background-color: rgb(21, 107, 107);
+
+    /* Choose a font */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Center the game on the page */
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+    
+    text-align: center;
+
+}
+
+header {
+    /* Center the heading */
+    text-align: center;
+}
+
+.pet-container {
+    /* align-content: center; */
+
+    /* Add a background color */
+    background-color: rgb(235, 231, 181);
+
+    /* Add padding */
+    padding: 1rem;
+
+    /* Set a width */
+    width: 50rem;
+
+    /* Round the corners */
+    border-radius: 12px;
+
+    /* Center Container */
+    margin: 0 auto;
+}
+
+.pet-screen {
+    /* Add a background color */
+    background-color: rgb(100, 99, 77);
+
+    /* Add padding */
+    padding: 1rem;
+
+    /* Center the content */
+    text-align: center;
+}
+
+
+#petFace {
+    font-family: monospace;
+
+    /* Increase the font size */
+    font-size: 50px;
+
+    /* Add spacing */
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+
+    /* for text faces */
+    white-space: pre;
+    letter-spacing: 0;
+    word-spacing: 0;
+
+}
+
+.stats {
+    /* Add spacing */
+    margin: 1rem;
+}
+
+.buttons {
+    /* Center the buttons */
+    align-content: center;
+    /* Add spacing between buttons */
+    margin: 1rem;
+    padding: 5px;
+}
+
+button {
+    /* Add padding */
+    padding: 1rem;
+    /* Remove or style the border */
+    border-style: none;
+    /* Round the corners */
+    border-radius: 12px;
+    /* Change the cursor */
+    cursor: crosshair;
+}
+
+button:hover {
+    /* Change the button appearance on hover */
+    background-color: chocolate;
+    color: rgb(255, 255, 255);
+}
